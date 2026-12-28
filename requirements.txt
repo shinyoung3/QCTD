@@ -1,0 +1,15 @@
+# Modeling and visualization
+numpy==2.2.6
+scipy==1.16.3
+pyxtal==1.1.4
+matplotlib==3.10.9
+
+# Quantum simulation
+qiskit==2.3.1
+qiskit-aer==0.17.2
+qiskit-algorithms==0.4.0
+
+# Example notebooks
+ipykernel==7.2.0
+pandas==2.3.2
+pormake==0.2.3
