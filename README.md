@@ -95,4 +95,9 @@ These Pauli terms form the cost function fed to Qiskit/IBM or any other quantum-
 
 ## Citation
 
-If you use QCTD in your research, please cite:
+If you use QCTD in your research, please cite the following paper.
+
+Shinyoung Kang and Jihan Kim.  
+**Quantum Computing-Based Discovery of Crystalline Network Topologies.**  
+*arXiv:2612.44228* (2026).  
+[arXiv](https://arxiv.org/abs/2612.44228) | [PDF](https://arxiv.org/pdf/2612.44228)
